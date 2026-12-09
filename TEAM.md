@@ -2,7 +2,7 @@
 
 - **Tên nhóm** CapuchinoAssassino
 - **Lớp** L3-Track 5
-- **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**
+- **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi** Tự chấm chéo trong nhóm: mỗi người đọc phần ma trận của người kế tiếp (1 đọc U04–U07, 2 đọc U08–U10, 3 đọc U01–U03)
 
 ## Thành viên
 
@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | Hung-341 | | | Người 1: `bac-eu.csv`, ma trận U01–U03, ca biên U02 SafeScore, `lab-8.md` câu 1, chép danh mục Ngày 7, xếp loại A01–A06, mục Tuân thủ pháp luật về AI của Charter |
 | 2 | thehoangnguyen0202 | | | Người 2: `so-sanh.csv`, ma trận U04–U07, ca biên U06, `lab-8.md` câu 2, xếp loại A08–A11 |
-| 3 | Hường (chưa có tên GitHub, Hung-341 commit hộ) | | | Người 3: `nist.csv`, ma trận U08–U10, `su-co.csv` (mở rộng), `lab-8.md` câu 3 và câu Ngày 9, xếp loại A12–A15 |
+| 3 | Hường | | | Người 3 (máy hỏng, Hường duyệt nội dung, Hung-341 commit hộ): `nist.csv`, ma trận U08–U10, `su-co.csv` (mở rộng), `lab-8.md` câu 3 và câu Ngày 9, xếp loại A12–A15 |
 
 ## Vai trong ba chu trình và Lab 8
 
