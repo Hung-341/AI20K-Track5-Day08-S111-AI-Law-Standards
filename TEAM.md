@@ -36,8 +36,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @rollingthunder02
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: so sánh 3 hệ thống theo cả EU AI Act và Luật AI Việt Nam (`so-sanh.csv`), xếp ma trận nghĩa vụ cho U04–U07 (FaceCheck, MoodCam, phát hiện gian lận, định giá động), viết ca biên U06 (`tranh-luan.md`), trả lời câu 2 trong `lab-8.md` và xếp loại rủi ro cho A08, A10, A11.
+- Điều học được: vai nhà cung cấp hay bên triển khai làm thay đổi hẳn danh sách nghĩa vụ, và ngay cả khi một hệ thống không thuộc rủi ro cao theo luật AI (như xác minh khuôn mặt 1:1) thì vẫn phải tuân thủ luật bảo vệ dữ liệu cá nhân (DPIA theo Luật 91 và GDPR).
 
 ### @nguoi-3
 

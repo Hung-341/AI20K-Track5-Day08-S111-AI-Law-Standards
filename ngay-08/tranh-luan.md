@@ -15,10 +15,10 @@
 
 ## U06 · Phát hiện gian lận: có phải rủi ro cao theo EU AI Act không?
 
-**Lập luận xếp rủi ro cao:** …
+**Lập luận xếp rủi ro cao:** Mô hình không chỉ gắn cờ mà **tự động khóa tài khoản tài xế** và giữ tiền cuốc 7 ngày. Đây là quyết định ảnh hưởng điều kiện làm việc và thu nhập của người làm việc, khớp Phụ lục III điểm 4(b). Ngoại lệ "phát hiện gian lận tài chính" nằm trong điểm 5(b), tức chỉ loại trừ khỏi nhóm chấm điểm tín dụng, không loại trừ khỏi điểm 4. Mô hình cũng chấm điểm từng người nên là lập hồ sơ cá nhân, không dùng được Điều 6(3).
 
-**Lập luận không xếp rủi ro cao:** …
+**Lập luận không xếp rủi ro cao:** Mục đích của hệ thống là chống gian lận thanh toán, không phải đánh giá hiệu suất hay quản lý tài xế. Bản tóm tắt cho thấy EU cố ý loại phát hiện gian lận ra khỏi danh sách rủi ro cao. Khóa 7 ngày là biện pháp tạm thời chờ xem xét, có người xem lại sau, nên có thể coi là việc chuẩn bị chứ chưa phải quyết định cuối.
 
-**Kết luận của nhóm:** …
+**Kết luận của nhóm:** Xếp `CAO` cho phần dùng ở EU, với giả định giống SafeScore là tài xế được coi là người làm việc theo điểm 4. Điểm quyết định là cơ chế tự khóa: nếu đổi thành "điểm cao chỉ đưa vào hàng chờ, người xem lại trước khi khóa" thì lập luận không xếp rủi ro cao mạnh hơn nhiều. Nhóm đề nghị đổi cơ chế ở EU như vậy và vẫn chuẩn bị nghĩa vụ rủi ro cao cho tới khi Pháp chế trả lời.
 
-**Câu hỏi cần Pháp chế trả lời:** …
+**Câu hỏi cần Pháp chế trả lời:** Ngoại lệ phát hiện gian lận ở Phụ lục III điểm 5(b) có áp dụng cho một hệ thống tự động khóa tài khoản và giữ thu nhập của tài xế không, hay hệ thống đó vẫn thuộc điểm 4(b)?

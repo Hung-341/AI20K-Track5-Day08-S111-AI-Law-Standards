@@ -5,7 +5,8 @@
 ## Ba câu hỏi
 1. Hệ thống nào hai luật xếp khác nhau nhiều nhất? Vì sao hai luật khác nhau ở chỗ đó?
    MoodCam (U05) lệch nhiều nhất: EU xếp `CAM` theo Điều 5(1)(f), còn Việt Nam chỉ là `THAP` vì các hành vi cấm ở Điều 7 Luật 134 (theo bản tóm tắt) không có suy luận cảm xúc ở nơi làm việc, và QĐ 33/2026 cũng không có mục nào như vậy. Ba hệ thống còn lại trong mục "Hai luật xếp rất khác nhau" là DriverFast, SafeScore và phát hiện gian lận: EU `CAO`, Việt Nam `THAP`. Lý do là hai luật xếp theo hai cách khác nhau. Phụ lục III của EU liệt kê **việc làm và quản lý người lao động**, còn danh mục QĐ 33/2026 chỉ có 6 lĩnh vực và không có tuyển dụng hay quản lý lao động. Chiều ngược lại cũng có: PayLater và Robotaxi là `CAO` ở Việt Nam (ngân hàng, giao thông) nhưng `NGOAI_PHAM_VI` ở EU vì chỉ chạy ở Việt Nam.
-2. CaseCo đóng vai gì với FaceCheck và Robotaxi, và điều đó đổi nghĩa vụ của CaseCo thế nào? …
+2. CaseCo đóng vai gì với FaceCheck và Robotaxi, và điều đó đổi nghĩa vụ của CaseCo thế nào?
+   Với cả hai CaseCo là **bên triển khai**, vì hệ thống do FaceCheck Pte. Ltd. và hãng xe nước ngoài xây, CaseCo chỉ mua về dùng. Vì vậy CaseCo không phải lập hồ sơ kỹ thuật hay tự đánh giá sự phù hợp; đó là việc của nhà cung cấp. Với Robotaxi (`CAO` theo QĐ 33/2026), CaseCo vẫn phải bảo đảm người giám sát can thiệp được, xử lý và báo sự cố, giải trình với cơ quan nhà nước (VN-HO, VN-SC, VN-GT). CaseCo còn là bên **bồi thường trước** nếu xe gây thiệt hại, sau đó mới đòi hãng xe hoàn trả. Với FaceCheck, AI Act gần như không đặt nghĩa vụ vì xác minh 1:1 bị loại khỏi Phụ lục III điểm 1(a). Nhưng CaseCo vẫn là bên kiểm soát dữ liệu khuôn mặt, nên vẫn phải làm DPIA theo Luật 91.
 3. Nếu chỉ được làm một nghĩa vụ trước 2/12/2027 cho DriverFast, nhóm chọn nghĩa vụ nào, vì sao? …
 
 ## Câu hỏi nhóm mang sang Ngày 9
