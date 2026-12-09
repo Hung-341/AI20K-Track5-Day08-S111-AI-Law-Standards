@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 08
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** CapuchinoAssassino
+- **Lớp** L3-Track 5
 - **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**
 
 ## Thành viên
@@ -10,8 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | Hung-341 | | | Người 1: `bac-eu.csv`, ma trận U01–U03, ca biên U02 SafeScore, `lab-8.md` câu 1, chép danh mục Ngày 7, xếp loại A01–A06, mục Tuân thủ pháp luật về AI của Charter |
+| 2 | rollingthunder02 | | | Người 2: `so-sanh.csv`, ma trận U04–U07, ca biên U06, `lab-8.md` câu 2, xếp loại A08–A11 |
+| 3 | | | | Người 3: `nist.csv`, ma trận U08–U10, `su-co.csv` (mở rộng), `lab-8.md` câu 3 và câu Ngày 9, xếp loại A12–A15 |
 
 ## Vai trong ba chu trình và Lab 8
 
@@ -19,16 +20,26 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · EU AI Act | | | |
-| Chu trình 2 · Luật AI Việt Nam | | | |
-| Chu trình 3 · NIST AI RMF | | | |
-| Lab 8 | | | |
+| Chu trình 1 · EU AI Act | Hung-341 | rollingthunder02 | Người 3 |
+| Chu trình 2 · Luật AI Việt Nam | rollingthunder02 | Người 3 | Hung-341 |
+| Chu trình 3 · NIST AI RMF | Người 3 | Hung-341 | rollingthunder02 |
+| Lab 8 | Hung-341 | rollingthunder02 | Người 3 |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @Hung-341
+
+- Việc đã làm: xếp bậc sáu tình huống EU, xếp DriverFast, SafeScore, chatbot theo cả hai luật và viết ca biên SafeScore.
+- Điều học được: cùng một hệ thống có thể rủi ro cao ở EU mà chỉ rủi ro thấp ở Việt Nam, vì EU xếp theo mục đích trong Phụ lục III còn Việt Nam xếp theo danh mục đóng của QĐ 33/2026.
+
+### @rollingthunder02
+
+- Việc đã làm:
+- Điều học được:
+
+### @nguoi-3
 
 - Việc đã làm:
 - Điều học được:

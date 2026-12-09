@@ -1,11 +1,17 @@
 # Lab 8: ghi chép của nhóm
 
-**Nhóm:** …   **Thành viên có mặt:** …
+**Nhóm:** CapuchinoAssassino   **Thành viên có mặt:** Hung-341, rollingthunder02
 
 ## Ba câu hỏi
-1. Hệ thống nào hai luật xếp khác nhau nhiều nhất? Vì sao hai luật khác nhau ở chỗ đó? …
+1. Hệ thống nào hai luật xếp khác nhau nhiều nhất? Vì sao hai luật khác nhau ở chỗ đó?
+   MoodCam (U05) lệch nhiều nhất: EU xếp `CAM` theo Điều 5(1)(f), còn Việt Nam chỉ là `THAP` vì các hành vi cấm ở Điều 7 Luật 134 (theo bản tóm tắt) không có suy luận cảm xúc ở nơi làm việc, và QĐ 33/2026 cũng không có mục nào như vậy. Ba hệ thống còn lại trong mục "Hai luật xếp rất khác nhau" là DriverFast, SafeScore và phát hiện gian lận: EU `CAO`, Việt Nam `THAP`. Lý do là hai luật xếp theo hai cách khác nhau. Phụ lục III của EU liệt kê **việc làm và quản lý người lao động**, còn danh mục QĐ 33/2026 chỉ có 6 lĩnh vực và không có tuyển dụng hay quản lý lao động. Chiều ngược lại cũng có: PayLater và Robotaxi là `CAO` ở Việt Nam (ngân hàng, giao thông) nhưng `NGOAI_PHAM_VI` ở EU vì chỉ chạy ở Việt Nam.
 2. CaseCo đóng vai gì với FaceCheck và Robotaxi, và điều đó đổi nghĩa vụ của CaseCo thế nào? …
 3. Nếu chỉ được làm một nghĩa vụ trước 2/12/2027 cho DriverFast, nhóm chọn nghĩa vụ nào, vì sao? …
 
 ## Câu hỏi nhóm mang sang Ngày 9
 - Ai trong CaseCo nên được quyền phê duyệt đưa một hệ thống rủi ro cao vào sử dụng? …
+
+## Nguồn điều luật đã kiểm
+- Bậc, mức, mã nghĩa vụ và mốc thời gian lấy từ `du-lieu/eu-ai-act-tom-tat.md`, `du-lieu/luat-ai-vn-tom-tat.md` và `du-lieu/nghia-vu.csv`.
+- Điểm (c), (f) của Điều 5(1) dẫn theo bản gốc Quy định (EU) 2024/1689. Nhóm chưa đối chiếu bản sửa 2026/1744.
+- Danh mục QĐ 33/2026 và Điều 9 Luật 134 nhóm đã đối chiếu với toàn văn ở Ngày 7.
